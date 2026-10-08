@@ -9,7 +9,7 @@ Adds extra maximum health when worn on armor.
 | | |
 |---|---|
 | Max level | IV |
-| Applies to | All armor |
+| Applies to | <img src="images/items/minecraft/diamond_helmet.png" width="20" height="20" alt="All armor" title="All armor"><img src="images/items/minecraft/diamond_chestplate.png" width="20" height="20" alt="All armor" title="All armor"><img src="images/items/minecraft/diamond_leggings.png" width="20" height="20" alt="All armor" title="All armor"><img src="images/items/minecraft/diamond_boots.png" width="20" height="20" alt="All armor" title="All armor"> All armor |
 | Found | Enchanting Table, Chest loot, Librarians, Woodland Mansion chests |
 
 - **I:** Adds +0.5 hearts of maximum health while worn on armor.
@@ -24,7 +24,7 @@ Adds extra protection value and armor points.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | All armor |
+| Applies to | <img src="images/items/minecraft/diamond_helmet.png" width="20" height="20" alt="All armor" title="All armor"><img src="images/items/minecraft/diamond_chestplate.png" width="20" height="20" alt="All armor" title="All armor"><img src="images/items/minecraft/diamond_leggings.png" width="20" height="20" alt="All armor" title="All armor"><img src="images/items/minecraft/diamond_boots.png" width="20" height="20" alt="All armor" title="All armor"> All armor |
 | Found | Enchanting Table, Chest loot, Librarians, Woodland Mansion chests, Village armorer chests |
 
 - **I:** +0.25 protection value and +0.5 armor points per armor piece.
@@ -40,7 +40,7 @@ Grants temporary resistance when your health gets low.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Chestplates |
+| Applies to | <img src="images/items/minecraft/diamond_chestplate.png" width="20" height="20" alt="Chestplates" title="Chestplates"> Chestplates |
 | Found | Enchanting Table, Chest loot, Librarians, Ancient City chests |
 
 - **I:** Triggers below 20% health and grants Resistance for 3 seconds.
@@ -56,7 +56,7 @@ Saves you from fatal damage once, then the angel needs to rest.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Chestplates |
+| Applies to | <img src="images/items/minecraft/diamond_chestplate.png" width="20" height="20" alt="Chestplates" title="Chestplates"> Chestplates |
 | Found | Chest loot, Ender Dragon |
 
 - **I:** Saves you from fatal damage once. Cooldown: 45 minutes.
@@ -70,7 +70,7 @@ Increases XP gained from collected experience orbs.
 | | |
 |---|---|
 | Max level | V |
-| Applies to | Helmets |
+| Applies to | <img src="images/items/minecraft/diamond_helmet.png" width="20" height="20" alt="Helmets" title="Helmets"> Helmets |
 | Found | Enchanting Table, Chest loot, Librarians |
 
 - **I:** +8% XP gained from collected experience orbs.
@@ -86,7 +86,7 @@ Turns your helmet into a moving light source.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Helmets |
+| Applies to | <img src="images/items/minecraft/diamond_helmet.png" width="20" height="20" alt="Helmets" title="Helmets"> Helmets |
 | Found | Enchanting Table, Chest loot, Librarians, Ancient City chests |
 
 - **I:** Creates bright light (level 15, like glowstone) around you. Does not block mob spawns.
@@ -100,7 +100,7 @@ Pulls nearby items and XP orbs toward you. Toggle it with its key (default: M).
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Leggings, Boots |
+| Applies to | <img src="images/items/minecraft/diamond_leggings.png" width="20" height="20" alt="Leggings" title="Leggings"> Leggings, <img src="images/items/minecraft/diamond_boots.png" width="20" height="20" alt="Boots" title="Boots"> Boots |
 | Found | Enchanting Table, Chest loot, Librarians, Abandoned Mineshaft chests |
 
 - **I:** Pulls items and XP orbs within 3 blocks.
@@ -116,7 +116,7 @@ Increases movement speed.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Boots |
+| Applies to | <img src="images/items/minecraft/diamond_boots.png" width="20" height="20" alt="Boots" title="Boots"> Boots |
 | Found | Enchanting Table, Chest loot, Librarians, Village armorer chests |
 
 - **I:** +5% movement speed.
@@ -130,7 +130,7 @@ Increases jump height.
 | | |
 |---|---|
 | Max level | II |
-| Applies to | Boots |
+| Applies to | <img src="images/items/minecraft/diamond_boots.png" width="20" height="20" alt="Boots" title="Boots"> Boots |
 | Found | Enchanting Table, Chest loot, Librarians, Village armorer chests |
 
 - **I:** Increases jump height by about +0.5 blocks.
@@ -143,7 +143,7 @@ Reduces knockback taken while wearing boots.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Boots |
+| Applies to | <img src="images/items/minecraft/diamond_boots.png" width="20" height="20" alt="Boots" title="Boots"> Boots |
 | Found | Enchanting Table, Chest loot, Librarians, Village armorer chests |
 
 - **I:** Reduces knockback taken by 15%.
@@ -159,7 +159,7 @@ Increases movement speed when worn on boots.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Boots |
+| Applies to | <img src="images/items/minecraft/diamond_boots.png" width="20" height="20" alt="Boots" title="Boots"> Boots |
 | Found | Enchanting Table, Chest loot, Librarians |
 
 - **I:** +5% movement speed while worn on boots.
@@ -175,7 +175,7 @@ Increases movement speed when worn on boots.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Boots |
+| Applies to | <img src="images/items/minecraft/diamond_boots.png" width="20" height="20" alt="Boots" title="Boots"> Boots |
 | Found | Enchanting Table, Chest loot, Librarians |
 
 - **I:** +5% movement speed while worn on boots.

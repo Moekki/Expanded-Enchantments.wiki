@@ -9,7 +9,7 @@ Mines nearby connected ore blocks of the same ore group.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Pickaxes |
+| Applies to | <img src="images/items/minecraft/diamond_pickaxe.png" width="20" height="20" alt="Pickaxes" title="Pickaxes"> Pickaxes |
 | Found | Enchanting Table, Chest loot, Librarians, Abandoned Mineshaft chests |
 
 - **I:** Mines connected ores of the same group. Default limit: 64 blocks, radius 6. Sneak to mine a single block.
@@ -23,7 +23,7 @@ Converts supported mining drops into smelted items.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Pickaxes |
+| Applies to | <img src="images/items/minecraft/diamond_pickaxe.png" width="20" height="20" alt="Pickaxes" title="Pickaxes"> Pickaxes |
 | Found | Enchanting Table, Chest loot, Librarians, Abandoned Mineshaft chests, Wither |
 | Not combinable with | Silk Touch |
 
@@ -38,7 +38,7 @@ Fells natural trees while avoiding tracked player-placed logs.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Axes |
+| Applies to | <img src="images/items/minecraft/diamond_axe.png" width="20" height="20" alt="Axes" title="Axes"> Axes |
 | Found | Enchanting Table, Chest loot, Librarians, Woodland Mansion chests |
 
 - **I:** Fells natural trees. Default limit: 96 logs, radius 10. Sneak to chop a single log.
@@ -52,7 +52,7 @@ Digs a 3×3 area with the shovel.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Shovels |
+| Applies to | <img src="images/items/minecraft/diamond_shovel.png" width="20" height="20" alt="Shovels" title="Shovels"> Shovels |
 | Found | Enchanting Table, Chest loot, Librarians, Abandoned Mineshaft chests |
 
 - **I:** Digs dirt, sand, gravel and similar blocks in a 3×3 area. Sneak to dig a single block.
@@ -66,7 +66,7 @@ Reaps ripe crops around you and replants them.
 | | |
 |---|---|
 | Max level | II |
-| Applies to | Hoes |
+| Applies to | <img src="images/items/minecraft/diamond_hoe.png" width="20" height="20" alt="Hoes" title="Hoes"> Hoes |
 | Found | Enchanting Table, Chest loot, Librarians, Woodland Mansion chests |
 
 - **I:** Reaps ripe crops in a 3×3 area and replants them. Sneak to harvest a single crop.

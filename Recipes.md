@@ -6,9 +6,9 @@
 
 | | | |
 |---|---|---|
-|  | <sub>Gold Ingot</sub> |  |
-| <sub>Amethyst Shard</sub> | <sub>Ghast Tear</sub> | <sub>Amethyst Shard</sub> |
-|  | <sub>Gold Ingot</sub> |  |
+|  | <img src="images/items/minecraft/gold_ingot.png" width="32" height="32" alt="Gold Ingot" title="Gold Ingot"> |  |
+| <img src="images/items/minecraft/amethyst_shard.png" width="32" height="32" alt="Amethyst Shard" title="Amethyst Shard"> | <img src="images/items/minecraft/ghast_tear.png" width="32" height="32" alt="Ghast Tear" title="Ghast Tear"> | <img src="images/items/minecraft/amethyst_shard.png" width="32" height="32" alt="Amethyst Shard" title="Amethyst Shard"> |
+|  | <img src="images/items/minecraft/gold_ingot.png" width="32" height="32" alt="Gold Ingot" title="Gold Ingot"> |  |
 
 Gives 1× Curse Breaker.
 
@@ -18,9 +18,9 @@ Gives 1× Curse Breaker.
 
 | | | |
 |---|---|---|
-| <sub>Amethyst Shard</sub> | <sub>Lapis Lazuli</sub> | <sub>Amethyst Shard</sub> |
-| <sub>Lapis Lazuli</sub> | <sub>Ender Pearl</sub> | <sub>Lapis Lazuli</sub> |
-| <sub>Iron Ingot</sub> | <sub>Amethyst Shard</sub> | <sub>Iron Ingot</sub> |
+| <img src="images/items/minecraft/amethyst_shard.png" width="32" height="32" alt="Amethyst Shard" title="Amethyst Shard"> | <img src="images/items/minecraft/lapis_lazuli.png" width="32" height="32" alt="Lapis Lazuli" title="Lapis Lazuli"> | <img src="images/items/minecraft/amethyst_shard.png" width="32" height="32" alt="Amethyst Shard" title="Amethyst Shard"> |
+| <img src="images/items/minecraft/lapis_lazuli.png" width="32" height="32" alt="Lapis Lazuli" title="Lapis Lazuli"> | <img src="images/items/minecraft/ender_pearl.png" width="32" height="32" alt="Ender Pearl" title="Ender Pearl"> | <img src="images/items/minecraft/lapis_lazuli.png" width="32" height="32" alt="Lapis Lazuli" title="Lapis Lazuli"> |
+| <img src="images/items/minecraft/iron_ingot.png" width="32" height="32" alt="Iron Ingot" title="Iron Ingot"> | <img src="images/items/minecraft/amethyst_shard.png" width="32" height="32" alt="Amethyst Shard" title="Amethyst Shard"> | <img src="images/items/minecraft/iron_ingot.png" width="32" height="32" alt="Iron Ingot" title="Iron Ingot"> |
 
 Gives 1× Enchantment Extractor.
 
@@ -30,8 +30,8 @@ Gives 1× Enchantment Extractor.
 
 | | | |
 |---|---|---|
-| <sub>Obsidian</sub> | <sub>Amethyst Shard</sub> | <sub>Obsidian</sub> |
-| <sub>Obsidian</sub> | <sub>Enchanting Table</sub> | <sub>Obsidian</sub> |
-| <sub>Obsidian</sub> | <img src="images/items/enchantment_extractor.png" width="32" height="32" alt="Enchantment Extractor" title="Enchantment Extractor"> | <sub>Obsidian</sub> |
+| <img src="images/items/minecraft/obsidian.png" width="32" height="32" alt="Obsidian" title="Obsidian"> | <img src="images/items/minecraft/amethyst_shard.png" width="32" height="32" alt="Amethyst Shard" title="Amethyst Shard"> | <img src="images/items/minecraft/obsidian.png" width="32" height="32" alt="Obsidian" title="Obsidian"> |
+| <img src="images/items/minecraft/obsidian.png" width="32" height="32" alt="Obsidian" title="Obsidian"> | <img src="images/items/minecraft/enchanting_table.png" width="32" height="32" alt="Enchanting Table" title="Enchanting Table"> | <img src="images/items/minecraft/obsidian.png" width="32" height="32" alt="Obsidian" title="Obsidian"> |
+| <img src="images/items/minecraft/obsidian.png" width="32" height="32" alt="Obsidian" title="Obsidian"> | <img src="images/items/enchantment_extractor.png" width="32" height="32" alt="Enchantment Extractor" title="Enchantment Extractor"> | <img src="images/items/minecraft/obsidian.png" width="32" height="32" alt="Obsidian" title="Obsidian"> |
 
 Gives 1× Enchantment Extraction Table.

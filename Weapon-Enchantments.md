@@ -9,7 +9,7 @@ Chance to steal health from enemies and heal yourself.
 | | |
 |---|---|
 | Max level | V |
-| Applies to | Swords, Trident, Mace, Spears |
+| Applies to | <img src="images/items/minecraft/diamond_sword.png" width="20" height="20" alt="Swords" title="Swords"> Swords, <img src="images/items/minecraft/trident.png" width="20" height="20" alt="Trident" title="Trident"> Trident, <img src="images/items/minecraft/mace.png" width="20" height="20" alt="Mace" title="Mace"> Mace, <img src="images/items/minecraft/iron_spear.png" width="20" height="20" alt="Spears" title="Spears"> Spears |
 | Found | Enchanting Table, Chest loot, Librarians, Bastion treasure room / Bastion chests |
 
 - **I:** 5% chance to steal 1 heart from enemies and heal yourself.
@@ -27,7 +27,7 @@ Increases attack speed for faster weapon recharge.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Swords, Axes, Trident, Mace, Spears |
+| Applies to | <img src="images/items/minecraft/diamond_sword.png" width="20" height="20" alt="Swords" title="Swords"> Swords, <img src="images/items/minecraft/diamond_axe.png" width="20" height="20" alt="Axes" title="Axes"> Axes, <img src="images/items/minecraft/trident.png" width="20" height="20" alt="Trident" title="Trident"> Trident, <img src="images/items/minecraft/mace.png" width="20" height="20" alt="Mace" title="Mace"> Mace, <img src="images/items/minecraft/iron_spear.png" width="20" height="20" alt="Spears" title="Spears"> Spears |
 | Found | Enchanting Table, Chest loot, Librarians, Village weaponsmith chests |
 
 - **I:** +5% attack speed for faster weapon recharge.
@@ -41,7 +41,7 @@ Increases damage against monsters at night.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Swords, Axes, Trident, Mace, Spears |
+| Applies to | <img src="images/items/minecraft/diamond_sword.png" width="20" height="20" alt="Swords" title="Swords"> Swords, <img src="images/items/minecraft/diamond_axe.png" width="20" height="20" alt="Axes" title="Axes"> Axes, <img src="images/items/minecraft/trident.png" width="20" height="20" alt="Trident" title="Trident"> Trident, <img src="images/items/minecraft/mace.png" width="20" height="20" alt="Mace" title="Mace"> Mace, <img src="images/items/minecraft/iron_spear.png" width="20" height="20" alt="Spears" title="Spears"> Spears |
 | Found | Enchanting Table, Chest loot, Librarians, Ancient City chests, Warden |
 
 - **I:** +10% damage against monsters at night.
@@ -57,7 +57,7 @@ Killing monsters can grant bonus XP.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Swords, Axes, Trident, Mace, Spears |
+| Applies to | <img src="images/items/minecraft/diamond_sword.png" width="20" height="20" alt="Swords" title="Swords"> Swords, <img src="images/items/minecraft/diamond_axe.png" width="20" height="20" alt="Axes" title="Axes"> Axes, <img src="images/items/minecraft/trident.png" width="20" height="20" alt="Trident" title="Trident"> Trident, <img src="images/items/minecraft/mace.png" width="20" height="20" alt="Mace" title="Mace"> Mace, <img src="images/items/minecraft/iron_spear.png" width="20" height="20" alt="Spears" title="Spears"> Spears |
 | Found | Enchanting Table, Chest loot, Librarians, Ancient City chests |
 
 - **I:** 15% chance to grant bonus XP when killing monsters.
@@ -73,7 +73,7 @@ More damage against weakened targets.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Swords, Axes, Spears |
+| Applies to | <img src="images/items/minecraft/diamond_sword.png" width="20" height="20" alt="Swords" title="Swords"> Swords, <img src="images/items/minecraft/diamond_axe.png" width="20" height="20" alt="Axes" title="Axes"> Axes, <img src="images/items/minecraft/iron_spear.png" width="20" height="20" alt="Spears" title="Spears"> Spears |
 | Found | Enchanting Table, Chest loot, Librarians, Bastion treasure room / Bastion chests, Village weaponsmith chests |
 
 - **I:** +10% damage against targets below 30% health.
@@ -89,7 +89,7 @@ Axes and maces can knock back and slow enemies.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Axes, Mace |
+| Applies to | <img src="images/items/minecraft/diamond_axe.png" width="20" height="20" alt="Axes" title="Axes"> Axes, <img src="images/items/minecraft/mace.png" width="20" height="20" alt="Mace" title="Mace"> Mace |
 | Found | Enchanting Table, Chest loot, Librarians, Bastion treasure room / Bastion chests |
 
 - **I:** 10% chance to knock back and slow enemies.
@@ -103,7 +103,7 @@ Mace attacks can shock and heavily slow nearby players and monsters.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Mace |
+| Applies to | <img src="images/items/minecraft/mace.png" width="20" height="20" alt="Mace" title="Mace"> Mace |
 | Found | Enchanting Table, Chest loot, Librarians, Bastion treasure room / Bastion chests |
 
 - **I:** 10% chance to shock nearby players and monsters for 0.3 seconds.
@@ -119,7 +119,7 @@ Spear attacks can poison the target.
 | | |
 |---|---|
 | Max level | II |
-| Applies to | Spears |
+| Applies to | <img src="images/items/minecraft/iron_spear.png" width="20" height="20" alt="Spears" title="Spears"> Spears |
 | Found | Enchanting Table, Chest loot, Librarians, Village weaponsmith chests |
 
 - **I:** 5% chance to inflict Poison I for 2.5 seconds.
@@ -132,7 +132,7 @@ A spear charge pins the target in place for a moment.
 | | |
 |---|---|
 | Max level | II |
-| Applies to | Spears |
+| Applies to | <img src="images/items/minecraft/iron_spear.png" width="20" height="20" alt="Spears" title="Spears"> Spears |
 | Found | Enchanting Table, Chest loot, Librarians, Village weaponsmith chests |
 
 - **I:** Charge attacks heavily slow the target for 1 second.
@@ -147,7 +147,7 @@ Bows and crossbows can fire additional temporary projectiles.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Bow, Crossbow |
+| Applies to | <img src="images/items/minecraft/bow.png" width="20" height="20" alt="Bow" title="Bow"> Bow, <img src="images/items/minecraft/crossbow.png" width="20" height="20" alt="Crossbow" title="Crossbow"> Crossbow |
 | Found | Enchanting Table, Chest loot, Librarians, Pillager Outpost chests |
 
 - **I:** 10% chance to fire +1 temporary projectile.
@@ -165,7 +165,7 @@ Increases attack speed for faster weapon recharge.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Swords, Axes, Trident, Mace, Spears |
+| Applies to | <img src="images/items/minecraft/diamond_sword.png" width="20" height="20" alt="Swords" title="Swords"> Swords, <img src="images/items/minecraft/diamond_axe.png" width="20" height="20" alt="Axes" title="Axes"> Axes, <img src="images/items/minecraft/trident.png" width="20" height="20" alt="Trident" title="Trident"> Trident, <img src="images/items/minecraft/mace.png" width="20" height="20" alt="Mace" title="Mace"> Mace, <img src="images/items/minecraft/iron_spear.png" width="20" height="20" alt="Spears" title="Spears"> Spears |
 | Found | Enchanting Table, Chest loot, Librarians |
 
 - **I:** +5% attack speed for faster weapon recharge.

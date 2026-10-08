@@ -23,7 +23,7 @@ Hostile mobs detect and focus you from farther away.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Chestplates, Leggings |
+| Applies to | <img src="images/items/minecraft/diamond_chestplate.png" width="20" height="20" alt="Chestplates" title="Chestplates"> Chestplates, <img src="images/items/minecraft/diamond_leggings.png" width="20" height="20" alt="Leggings" title="Leggings"> Leggings |
 | Found | Enchanting Table, Chest loot, Dungeon chests |
 
 - **I:** Hostile mobs detect and focus you within 20 blocks.
@@ -37,7 +37,7 @@ Killed monsters can respawn nearby, but curse-spawned mobs cannot chain it.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Swords, Axes, Trident, Mace, Bow, Crossbow, Spears |
+| Applies to | <img src="images/items/minecraft/diamond_sword.png" width="20" height="20" alt="Swords" title="Swords"> Swords, <img src="images/items/minecraft/diamond_axe.png" width="20" height="20" alt="Axes" title="Axes"> Axes, <img src="images/items/minecraft/trident.png" width="20" height="20" alt="Trident" title="Trident"> Trident, <img src="images/items/minecraft/mace.png" width="20" height="20" alt="Mace" title="Mace"> Mace, <img src="images/items/minecraft/bow.png" width="20" height="20" alt="Bow" title="Bow"> Bow, <img src="images/items/minecraft/crossbow.png" width="20" height="20" alt="Crossbow" title="Crossbow"> Crossbow, <img src="images/items/minecraft/iron_spear.png" width="20" height="20" alt="Spears" title="Spears"> Spears |
 | Found | Enchanting Table, Chest loot, Dungeon chests |
 
 - **I:** 25% chance to respawn 1 killed monster nearby.
@@ -53,7 +53,7 @@ Randomly plays cursed scream and door-lock sounds while equipped.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Helmets, Chestplates, Leggings, Boots |
+| Applies to | <img src="images/items/minecraft/diamond_helmet.png" width="20" height="20" alt="Helmets" title="Helmets"> Helmets, <img src="images/items/minecraft/diamond_chestplate.png" width="20" height="20" alt="Chestplates" title="Chestplates"> Chestplates, <img src="images/items/minecraft/diamond_leggings.png" width="20" height="20" alt="Leggings" title="Leggings"> Leggings, <img src="images/items/minecraft/diamond_boots.png" width="20" height="20" alt="Boots" title="Boots"> Boots |
 | Found | Enchanting Table, Chest loot, Dungeon chests |
 
 - **I:** Random cursed scream and door-lock sounds can play within 5 minutes.
@@ -67,7 +67,7 @@ Makes surfacing underwater extremely difficult.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Boots |
+| Applies to | <img src="images/items/minecraft/diamond_boots.png" width="20" height="20" alt="Boots" title="Boots"> Boots |
 | Found | Enchanting Table, Chest loot |
 
 - **I:** Prevents reliable surfacing underwater and pulls you down.
@@ -81,7 +81,7 @@ Burning arrows can ignite wood on impact.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Bow, Crossbow |
+| Applies to | <img src="images/items/minecraft/bow.png" width="20" height="20" alt="Bow" title="Bow"> Bow, <img src="images/items/minecraft/crossbow.png" width="20" height="20" alt="Crossbow" title="Crossbow"> Crossbow |
 | Found | Enchanting Table, Chest loot |
 
 - **I:** Burning arrows ignite wooden blocks on impact.
@@ -95,7 +95,7 @@ Movement and sprinting become more exhausting while equipped.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Helmets, Chestplates, Leggings, Boots |
+| Applies to | <img src="images/items/minecraft/diamond_helmet.png" width="20" height="20" alt="Helmets" title="Helmets"> Helmets, <img src="images/items/minecraft/diamond_chestplate.png" width="20" height="20" alt="Chestplates" title="Chestplates"> Chestplates, <img src="images/items/minecraft/diamond_leggings.png" width="20" height="20" alt="Leggings" title="Leggings"> Leggings, <img src="images/items/minecraft/diamond_boots.png" width="20" height="20" alt="Boots" title="Boots"> Boots |
 | Found | Enchanting Table, Chest loot, Dungeon chests |
 
 - **I:** Movement and sprinting become more exhausting while equipped.
@@ -107,7 +107,7 @@ Catches break loose and the rod wears out twice as fast.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Fishing Rod |
+| Applies to | <img src="images/items/minecraft/fishing_rod.png" width="20" height="20" alt="Fishing Rod" title="Fishing Rod"> Fishing Rod |
 | Found | Chest loot |
 
 - **I:** 20% chance to lose the catch. Double durability cost.
@@ -135,7 +135,7 @@ When an enemy hits you, you sometimes drop your weapon.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Swords, Axes, Trident, Mace, Spears |
+| Applies to | <img src="images/items/minecraft/diamond_sword.png" width="20" height="20" alt="Swords" title="Swords"> Swords, <img src="images/items/minecraft/diamond_axe.png" width="20" height="20" alt="Axes" title="Axes"> Axes, <img src="images/items/minecraft/trident.png" width="20" height="20" alt="Trident" title="Trident"> Trident, <img src="images/items/minecraft/mace.png" width="20" height="20" alt="Mace" title="Mace"> Mace, <img src="images/items/minecraft/iron_spear.png" width="20" height="20" alt="Spears" title="Spears"> Spears |
 | Found | Enchanting Table, Chest loot, Dungeon chests |
 
 - **I:** 5% chance to drop the weapon when an enemy hits you.

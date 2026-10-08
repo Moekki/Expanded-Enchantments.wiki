@@ -17,6 +17,52 @@ const read = f => fs.readFileSync(f, 'utf8');
 const readJson = f => JSON.parse(read(f));
 const LANG = readJson(path.join(ASSETS, 'lang', 'en_us.json'));
 const write = (name, text) => { fs.writeFileSync(path.join(WIKI, name + '.md'), text.trim() + '\n'); console.log('wrote', name); };
+// ---------------- item icons: the mod's own textures plus vanilla ones from the Minecraft jar of the dev setup
+const ICONS = path.join(WIKI, 'images', 'items');
+const VANILLA_DIR = path.join(ICONS, 'minecraft');
+const VANILLA_TEXTURES = {
+  gold_ingot: 'item/gold_ingot', amethyst_shard: 'item/amethyst_shard', ghast_tear: 'item/ghast_tear',
+  lapis_lazuli: 'item/lapis_lazuli', ender_pearl: 'item/ender_pearl', iron_ingot: 'item/iron_ingot',
+  obsidian: 'block/obsidian', enchanting_table: 'block/enchanting_table_side',
+  book: 'item/book', enchanted_book: 'item/enchanted_book', experience_bottle: 'item/experience_bottle',
+  diamond_sword: 'item/diamond_sword', diamond_axe: 'item/diamond_axe', diamond_pickaxe: 'item/diamond_pickaxe',
+  diamond_shovel: 'item/diamond_shovel', diamond_hoe: 'item/diamond_hoe', iron_spear: 'item/iron_spear',
+  trident: 'item/trident', mace: 'item/mace', bow: 'item/bow', crossbow: 'item/crossbow_standby',
+  elytra: 'item/elytra', fishing_rod: 'item/fishing_rod',
+  diamond_helmet: 'item/diamond_helmet', diamond_chestplate: 'item/diamond_chestplate',
+  diamond_leggings: 'item/diamond_leggings', diamond_boots: 'item/diamond_boots',
+};
+function findMinecraftJar(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      const found = findMinecraftJar(full);
+      if (found) return found;
+    } else if (/^minecraft-merged-.*\.jar$/.test(entry.name) && !entry.name.includes('sources')) {
+      return full;
+    }
+  }
+  return null;
+}
+function copyVanillaIcons() {
+  const jar = findMinecraftJar(path.join(MOD, '.gradle', 'loom-cache', 'minecraftMaven'));
+  if (!jar) throw new Error('Minecraft jar not found - build the mod once so .gradle/loom-cache exists');
+  const tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'ee-wiki-'));
+  const entries = Object.values(VANILLA_TEXTURES).map(t => `assets/minecraft/textures/${t}.png`);
+  // Windows ships a tar that reads zip files; elsewhere unzip does the job.
+  const winTar = 'C:/Windows/System32/tar.exe';
+  if (fs.existsSync(winTar)) require('child_process').execFileSync(winTar, ['-xf', jar, '-C', tmp, ...entries]);
+  else require('child_process').execFileSync('unzip', ['-o', '-q', jar, ...entries, '-d', tmp]);
+  fs.mkdirSync(VANILLA_DIR, { recursive: true });
+  for (const [name, texture] of Object.entries(VANILLA_TEXTURES)) {
+    fs.copyFileSync(path.join(tmp, 'assets', 'minecraft', 'textures', texture + '.png'), path.join(VANILLA_DIR, name + '.png'));
+  }
+  fs.rmSync(tmp, { recursive: true, force: true });
+}
+copyVanillaIcons();
+const img = (src, size, title) => `<img src="${src}" width="${size}" height="${size}" alt="${title}" title="${title}">`;
+const vanillaIcon = (name, size, title) => VANILLA_TEXTURES[name] ? img(`images/items/minecraft/${name}.png`, size, title) : '';
+
 const tagValues = rel => { try { return readJson(path.join(RES, 'data', rel)).values.map(v => typeof v === 'string' ? v : v.id); } catch { return []; } };
 
 // ---------------- enchantments
@@ -36,7 +82,8 @@ const configJava = read(path.join(JAVA, 'config', 'ExpandedEnchantmentsConfig.ja
 const camel = id => id.replace(/_(\w)/g, (_, c) => c.toUpperCase());
 const OPTIONAL = new Set(ENCHANT_IDS.filter(id => new RegExp(`public Boolean ${camel(id)} = false;`).test(configJava)));
 
-// Readable names for the item tags the enchantments use.
+// Readable names (and icons) for the item tags the enchantments use. The shield has no flat item texture in
+// vanilla - it is drawn as a 3D model - so it stays text only.
 const ITEM_NAMES = {
   '#minecraft:enchantable/foot_armor': 'Boots', '#minecraft:enchantable/head_armor': 'Helmets',
   '#minecraft:enchantable/chest_armor': 'Chestplates', '#minecraft:enchantable/leg_armor': 'Leggings',
@@ -46,6 +93,13 @@ const ITEM_NAMES = {
   'minecraft:trident': 'Trident', 'minecraft:mace': 'Mace', 'minecraft:bow': 'Bow', 'minecraft:crossbow': 'Crossbow',
   'minecraft:shield': 'Shield', 'minecraft:elytra': 'Elytra',
 };
+const ITEM_ICONS = {
+  Boots: ['diamond_boots'], Helmets: ['diamond_helmet'], Chestplates: ['diamond_chestplate'], Leggings: ['diamond_leggings'],
+  'All armor': ['diamond_helmet', 'diamond_chestplate', 'diamond_leggings', 'diamond_boots'], 'Fishing Rod': ['fishing_rod'],
+  Swords: ['diamond_sword'], Axes: ['diamond_axe'], Spears: ['iron_spear'], Pickaxes: ['diamond_pickaxe'], Hoes: ['diamond_hoe'],
+  Shovels: ['diamond_shovel'], Trident: ['trident'], Mace: ['mace'], Bow: ['bow'], Crossbow: ['crossbow'], Elytra: ['elytra'],
+};
+const itemIcons = (name, size) => (ITEM_ICONS[name] || []).map(i => vanillaIcon(i, size, name)).join('');
 function itemsOf(ref) {
   if (ITEM_NAMES[ref]) return [ITEM_NAMES[ref]];
   if (ref.startsWith(`#${NS}:`)) {
@@ -55,6 +109,10 @@ function itemsOf(ref) {
 }
 const appliesTo = id => [...new Set(itemsOf(DEF[id].supported_items))].join(', ');
 const needsBook = id => ['Elytra', 'Shield'].includes(appliesTo(id));
+const appliesToItems = id => [...new Set(itemsOf(DEF[id].supported_items))];
+// Category pages: icon and name for every item. Overview: icons only, text where there is no icon.
+const appliesToFull = id => appliesToItems(id).map(n => `${itemIcons(n, 20)} ${n}`.trim()).join(', ');
+const appliesToCompact = id => appliesToItems(id).map(n => itemIcons(n, 20) || n).join(' ');
 
 // Boss drops and themed chests, read from the handlers so the wiki follows the mod.
 const MOD_CONST = Object.fromEntries([...read(path.join(JAVA, 'registry', 'ModEnchantments.java')).matchAll(/ResourceKey<Enchantment> (\w+) = key\("(\w+)"\)/g)].map(m => [m[1], m[2]]));
@@ -142,7 +200,7 @@ function section(id) {
   const def = DEF[id];
   const rows = [
     ['Max level', roman(def.max_level)],
-    ['Applies to', appliesTo(id)],
+    ['Applies to', appliesToFull(id)],
     ['Found', sources(id)],
   ];
   if (def.exclusive_set) rows.push(['Not combinable with', [].concat(def.exclusive_set).map(e => humanizeVanilla(e)).join(', ')]);
@@ -164,7 +222,7 @@ for (const c of CATEGORIES) {
 // Overview of everything.
 const overviewRow = id => {
   const kind = CURSES.has(id) ? 'Curse' : OPTIONAL.has(id) ? 'Optional' : TREASURE.has(id) ? 'Treasure' : '';
-  return `| [${nameOf(id)}](${categoryOf(id).page}#${anchor(id)}) | ${roman(DEF[id].max_level)} | ${appliesTo(id)} | ${kind} | ${LANG[`enchantment.${NS}.${id}.description`]} |`;
+  return `| [${nameOf(id)}](${categoryOf(id).page}#${anchor(id)}) | ${roman(DEF[id].max_level)} | ${appliesToCompact(id)} | ${kind} | ${LANG[`enchantment.${NS}.${id}.description`]} |`;
 };
 write('Enchantments', `# All Enchantments
 
@@ -205,13 +263,13 @@ Some structures have an **extra** chance for a book that fits them. This comes o
 
 | Structure | Chance | Possible books |
 |---|---|---|
-${THEMES.map(t => `| ${t.chests.join(', ')} | ${pct(t.chance)} | ${t.ids.map(id => `[${nameOf(id)}](${categoryOf(id).page}#${anchor(id)})`).join(', ')} |`).join('\n')}
+${THEMES.map(t => `| ${t.chests.join(', ')} | ${pct(t.chance)} | ${vanillaIcon('enchanted_book', 20, 'Enchanted Book')} ${t.ids.map(id => `[${nameOf(id)}](${categoryOf(id).page}#${anchor(id)})`).join(', ')} |`).join('\n')}
 
 ## Bosses
 
 | Boss | Book | Chance |
 |---|---|---|
-${BOSS_DROPS.map(b => `| ${b.boss} | ${b.ids.map(id => `[${nameOf(id)}](${categoryOf(id).page}#${anchor(id)})`).join(' or ')} | ${pct(b.chance)} |`).join('\n')}
+${BOSS_DROPS.map(b => `| ${b.boss} | ${vanillaIcon('enchanted_book', 20, 'Enchanted Book')} ${b.ids.map(id => `[${nameOf(id)}](${categoryOf(id).page}#${anchor(id)})`).join(' or ')} | ${pct(b.chance)} |`).join('\n')}
 
 Boss books are level I. Combine two books on an anvil to raise the level.
 
@@ -225,7 +283,6 @@ Boss books are level I. Combine two books on an anvil to raise the level.
 The [Enchantment Extraction Table](Enchantment-Extraction-Table) moves an enchantment from an item onto a book, so you can put it on a different item.`);
 
 // ---------------- recipes and icons
-const ICONS = path.join(WIKI, 'images', 'items');
 fs.mkdirSync(ICONS, { recursive: true });
 for (const f of fs.readdirSync(path.join(ASSETS, 'textures', 'item'))) fs.copyFileSync(path.join(ASSETS, 'textures', 'item', f), path.join(ICONS, f));
 fs.copyFileSync(path.join(ASSETS, 'textures', 'block', 'enchantment_extractor_block_front.png'), path.join(ICONS, 'enchantment_extractor_block.png'));
@@ -235,7 +292,7 @@ const itemName = id => id.startsWith(NS + ':')
   : humanizeVanilla(id);
 const icon = (id, size) => fs.existsSync(path.join(ICONS, id.split(':')[1] + '.png')) && id.startsWith(NS + ':')
   ? `<img src="images/items/${id.split(':')[1]}.png" width="${size}" height="${size}" alt="${itemName(id)}" title="${itemName(id)}">` : '';
-const cell = id => id ? (icon(id, 32) || `<sub>${itemName(id)}</sub>`) : '';
+const cell = id => id ? (icon(id, 32) || vanillaIcon(id.split(':')[1], 32, itemName(id)) || `<sub>${itemName(id)}</sub>`) : '';
 const RECIPES = fs.readdirSync(path.join(DATA, 'recipe')).map(f => readJson(path.join(DATA, 'recipe', f)));
 write('Recipes', `# Recipes
 

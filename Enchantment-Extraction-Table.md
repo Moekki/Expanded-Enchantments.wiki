@@ -16,11 +16,11 @@ Break the table with a pickaxe to take it with you. Items left inside drop when 
 ## Extracting an enchantment
 
 1. Put the enchanted item into the **Item** slot (left).
-2. Put a normal **Book** into the **Book** slot (middle).
-3. Put an **Enchantment Extractor** into the **Tool** slot (right).
+2. Put a normal <img src="images/items/minecraft/book.png" width="20" height="20" alt="Book" title="Book"> **Book** into the **Book** slot (middle).
+3. Put an <img src="images/items/enchantment_extractor.png" width="20" height="20" alt="Enchantment Extractor" title="Enchantment Extractor"> **Enchantment Extractor** into the **Tool** slot (right).
 4. Click the enchantment you want on the right side.
 
-The book turns into an enchanted book with exactly that enchantment at its level. The enchantment disappears from the item, and one Extractor is used up. If you put in more than one book, the new enchanted book goes straight into your inventory.
+The book turns into an <img src="images/items/minecraft/enchanted_book.png" width="20" height="20" alt="Enchanted Book" title="Enchanted Book"> enchanted book with exactly that enchantment at its level. The enchantment disappears from the item, and one Extractor is used up. If you put in more than one book, the new enchanted book goes straight into your inventory.
 
 ## Removing curses
 
@@ -28,8 +28,8 @@ The book turns into an enchanted book with exactly that enchantment at its level
 
 Curses are listed too (in red). To pull one off you need:
 
-- a **Curse Breaker** in the Tool slot instead of the Extractor, and
-- **5 experience levels**.
+- a <img src="images/items/curse_breaker.png" width="20" height="20" alt="Curse Breaker" title="Curse Breaker"> **Curse Breaker** in the Tool slot instead of the Extractor, and
+- <img src="images/items/minecraft/experience_bottle.png" width="20" height="20" alt="Experience" title="Experience"> **5 experience levels**.
 
 The curse moves onto the book like a normal enchantment, and the Curse Breaker is used up. In creative mode it costs no levels.
 

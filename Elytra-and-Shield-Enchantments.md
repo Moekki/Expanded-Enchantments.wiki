@@ -9,7 +9,7 @@ Automatically activates your Elytra after falling.
 | | |
 |---|---|
 | Max level | I |
-| Applies to | Elytra |
+| Applies to | <img src="images/items/minecraft/elytra.png" width="20" height="20" alt="Elytra" title="Elytra"> Elytra |
 | Found | Enchanting Table (books only), Chest loot, Librarians, End City chests |
 
 - **I:** Automatically activates your Elytra after the configured fall distance.
@@ -23,7 +23,7 @@ Adds protection-like defense to Elytra.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Elytra |
+| Applies to | <img src="images/items/minecraft/elytra.png" width="20" height="20" alt="Elytra" title="Elytra"> Elytra |
 | Found | Chest loot, End City chests, Ender Dragon |
 
 - **I:** Adds +1 protection value while wearing Elytra.
@@ -39,7 +39,7 @@ Rockets last longer while gliding.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Elytra |
+| Applies to | <img src="images/items/minecraft/elytra.png" width="20" height="20" alt="Elytra" title="Elytra"> Elytra |
 | Found | Enchanting Table (books only), Chest loot, Librarians, End City chests |
 
 - **I:** Rockets last 25% longer while gliding.

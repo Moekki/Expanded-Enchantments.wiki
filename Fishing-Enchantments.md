@@ -9,7 +9,7 @@ Sometimes drags hostile water creatures ashore while fishing.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Fishing Rod |
+| Applies to | <img src="images/items/minecraft/fishing_rod.png" width="20" height="20" alt="Fishing Rod" title="Fishing Rod"> Fishing Rod |
 | Found | Enchanting Table, Chest loot, Librarians, Shipwreck treasure / Buried treasure chests, Elder Guardian (25%) |
 
 - **I:** 8% chance for a drowned. Killing it hands you the lost catch twice over.
@@ -25,7 +25,7 @@ Catches several fish at once.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Fishing Rod |
+| Applies to | <img src="images/items/minecraft/fishing_rod.png" width="20" height="20" alt="Fishing Rod" title="Fishing Rod"> Fishing Rod |
 | Found | Enchanting Table, Chest loot, Librarians, Shipwreck treasure / Buried treasure chests |
 
 - **I:** 60% chance for one extra fish.
@@ -41,7 +41,7 @@ Additionally enchants gear pulled from the water.
 | | |
 |---|---|
 | Max level | II |
-| Applies to | Fishing Rod |
+| Applies to | <img src="images/items/minecraft/fishing_rod.png" width="20" height="20" alt="Fishing Rod" title="Fishing Rod"> Fishing Rod |
 | Found | Enchanting Table, Chest loot, Librarians, Shipwreck treasure / Buried treasure chests |
 
 - **I:** Enchants enchantable catches at level 15.
@@ -56,7 +56,7 @@ The hook wounds what it hits and reels it in harder.
 | | |
 |---|---|
 | Max level | III |
-| Applies to | Fishing Rod |
+| Applies to | <img src="images/items/minecraft/fishing_rod.png" width="20" height="20" alt="Fishing Rod" title="Fishing Rod"> Fishing Rod |
 | Found | Enchanting Table, Chest loot, Librarians, Shipwreck treasure / Buried treasure chests, Elder Guardian (25%) |
 
 - **I:** 2 damage, 1.5x pull.
